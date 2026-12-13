@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout | Quick Bite</title>
+  <meta name="description" content="Don't leave your cravings hanging! Complete your order, enter your details and let the good food jourbey begin.">
+<meta name="theme-color" content="#3B3633">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>&#127828;</text></svg>">
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+  <header class="site-header" id="top">
+    <a href="index.html" class="logo">Graceys' Quick Bite</a>
+    
+    <button class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">&#9776;</button>
+
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <button class="nav-close" id="nav-close" aria-label="Close menu">&times;</button>
+      <ul class="nav-list">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="categories.html" class="nav-link">Categories</a></li>
+        <li><a href="menu.html" class="nav-link">Menu</a></li>
+        <li><a href="hours.html" class="nav-link">Hours</a></li>
+        <li><a href="cart.html" class="nav-link">Cart <span class="cart-count js-cart-count">0</span></a></li>
+      </ul>
+    </nav>
+
+  </header>
+
+  <div class="nav-overlay" id="nav-overlay"></div>
+
+  <main>
+    <section class="page-header">
+      <h1 class="page-title">Checkout</h1>
+      <p class="page-text">Tell us where to deliver your food.</p>
+    </section>
+
+    <section class="checkout" id="checkout">
+      <div class="cart-empty js-checkout-empty" hidden>
+        <p>Your cart is empty, so there is nothing to check out.</p>
+        <a href="menu.html" class="btn">Browse the menu</a>
+      </div>
+
+      <div class="checkout-layout js-checkout-layout">
+        <form class="checkout-form js-checkout-form" novalidate>
+
+          <div class="form-group">
+            <label for="customer-name">FULL name</label>
+            <input type="text" id="customer-name" autocomplete="name" aria-describedby="error-name">
+            <p class="form-error js-error-name" id="error-name"></p>
+          </div>
+
+          <div class="form-group">
+            <label for="customer-phone">Phone number</label>
+            <input type="text" id="customer-phone" autocomplete="tel" placeholder="0712 345 647" aria-describedby="error-phone">
+            <p class="form-error js-error-phone" id="error-phone"></p>
+          </div>
+
+          <div class="form-group">
+            <label for="customer-address">Delivery address</label>
+            <textarea id="customer-address" rows="3" autocomplete="street-address" placeholder="Street, estate, house number, landmark" aria-describedby="error-address"></textarea>
+            <p class="form-error js-error-address" id="error-address"></p>
+          </div>
+
+          <div class="form-group">
+            <label for="customer-notes">Notes for the rider (optional)</label>
+            <textarea id="customer-notes" rows="2" placeholder="Gate code, extra sauce, no onions..."></textarea>
+          </div>
+
+          <fieldset class="payment-options">
+            <legend>Payment method</legend>
+            <label class="payment-option">
+              <input type="radio" name="payment" value="cash" checked>
+              Cash on delivery
+            </label>
+            <label class="payment-option">
+              <input type="radio" name="payment" value="mpesa">
+              M-Pesa
+            </label>
+          </fieldset>
+
+          <button type="submit" class="btn checkout-btn">Place order</button>
+
+        </form>
+
+        <aside class="cart-summary js-checkout-summary" aria-label="Order summary"></aside>
+      </div>
+
+      <!--This will be shown after a successful delivery-->
+      <div class="confirmation js-confirmation" hidden>
+        <h2 class="confirmation-title" tabindex="-1">Thank you, your order is placed!</h2>
+        <p>Order number: <strong class="js-confirm-id"></strong></p>
+
+        <ul class="confirmation-items js-confirm-items"></ul>
+
+        <p>Total: <strong class="js-confirm-total"></strong> (<span class="js-confirm-payment"></span>)</p>
+        <p>Delivering to: <span class="js-confirm-address"></span></p>
+        <p>We'll call <span class="js-confirm-phone"></span> if we need anything.</p>
+
+        <a href="menu.html" class="btn">Back to the menu</a>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+  <div class="footer-grid">
+
+    <div>
+      <h2 class="footer-title">Quick Bite</h2>
+      <p>Hot, fresh and ready when you are.</p>
+    </div>
+
+    <div>
+      <h2 class="footer-title">Visit us</h2>
+      <address>
+        <p>Your street, Your town</p>
+        <p><a href="tel:+254712345678">0707 777 777</a></p>
+        <p><a href="mailto:hello@quickbite.example">hello@grequickbite.com</a></p>
+      </address>
+    </div>
+
+    <div>
+      <h2 class="footer-title">Explore</h2>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="categories.html">Categories</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="hours.html">Hours</a></li>
+        <li><a href="cart.html">Cart</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <p class="footer-copy">&copy; 2026 Quick Bite. All rights reserved.</p>
+</footer>
+  
+  
+  <script src="scripts/script.js"></script>
+  <script src="scripts/cart.js"></script>
+  <script src="scripts/menu-data.js"></script>
+  <script src="scripts/checkout.js"></script>
+</body>
+</html>

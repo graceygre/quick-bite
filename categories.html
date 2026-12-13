@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Category | Quick Bite</title>
+  <meta name="description" content="Browse Quick Bite's food categories: burgers, pizza, fries, coffee, chicken and hotdog.">
+<meta name="theme-color" content="#3B3633">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>&#127828;</text></svg>">
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <a href="index.html" class="logo">Graceys' Quick Bite</a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">&#9776;</button>
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <button class="nav-close" id="nav-close" aria-label="Close menu">&times;</button>
+      <ul class="nav-list">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="category.html" class="nav-link active">Categories</a></li>
+        <li><a href="menu.html" class="nav-link">Menu</a></li>
+        <li><a href="hours.html">Hours</a></li>
+        <li><a href="cart.html" class="nav-link">Cart <span class="cart-count js-cart-count">0</span>
+        </a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="nav-overlay" id="nav-overlay"></div>
+
+  <main>
+    <section class="page-header">
+      <h1 class="page-title">Our Categories</h1>
+      <p class="page-text">Pick your favorite and see what's cooking.</p>
+    </section>
+
+    <section class="categories" id="categories">
+      <div class="category-grid">
+        <a href="menu.html" class="category-card">
+          <img src="images/burger.jpg" alt="Juicy beef burger" class="category-img">
+          <h2 class="category-name">Burger</h2>
+          <p class="category-desc">Big bites, bigger feelings.</p>
+        </a>
+        <a href="menu.html" class="category-card">
+          <img src="images/chicken.jpg" alt="Chicken" class="category-img">
+          <h2 class="category-name">Chicken</h2>
+          <p class="category-desc">Crispy outside, juicy inside</p>
+        </a>
+        <a href="menu.html" class="category-card">
+          <img src="images/pizza (2).jpg" alt="Pizza" class="category-img">
+          <h2 class="category-name">Pizza</h2>
+          <p class="category-desc">Hot from the oven, cheesy to the edge.</p>
+        </a>
+        <a href="menu.html" class="category-card">
+          <img src="images/fries.jpg" alt="Fries" class="category-img">
+          <h2 class="category-name">Fries</h2>
+          <p class="category-desc">Golden, crisp and perfectly salted.</p>
+        </a>
+        <a href="menu.html" class="category-card">
+          <img src="images/hot dog.jpg" alt="Hotdog" class="category-img">
+          <h2 class="category-name">Hot dog</h2>
+          <p class="category-desc">Smoky, savory and full of flavor.</p>
+        </a>
+        <a href="menu.html" class="category-card">
+          <img src="images/coffee.jpg" alt="Coffee" class="category-img">
+          <h2 class="category-name">Coffee</h2>
+          <p class="category-desc">Fresh and hot, the perfect companion.</p>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+  <div class="footer-grid">
+
+    <div>
+      <h2 class="footer-title">Quick Bite</h2>
+      <p>Hot, fresh and ready when you are.</p>
+    </div>
+
+    <div>
+      <h2 class="footer-title">Visit us</h2>
+      <address>
+        <p>Your street, Your town</p>
+        <p><a href="tel:+254712345678">0707 777 777</a></p>
+        <p><a href="mailto:hello@quickbite.example">hello@grequickbite.com</a></p>
+      </address>
+    </div>
+
+    <div>
+      <h2 class="footer-title">Explore</h2>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="categories.html">Categories</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="hours.html">Hours</a></li>
+        <li><a href="cart.html">Cart</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <p class="footer-copy">&copy; 2026 Quick Bite. All rights reserved.</p>
+</footer>
+  
+  <script src="scripts/script.js"></script>
+  <script src="scripts/cart.js"></script>
+</body>
+</html>
